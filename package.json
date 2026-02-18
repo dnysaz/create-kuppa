@@ -1,0 +1,16 @@
+{
+    "name": "create-kuppa",
+    "version": "1.0.0",
+    "description": "kuppa.js starter kit installer",
+    "bin": {
+      "create-kuppa": "bin/cli.js"
+    },
+    "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "Ketut Dana",
+    "license": "MIT",
+    "dependencies": {
+      "chalk": "^4.1.2"
+    }
+  }
